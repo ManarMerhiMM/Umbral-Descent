@@ -1,0 +1,1 @@
+Game screenshots for readme.md goes in this folder (this file will be deleted later)
